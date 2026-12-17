@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 60" width="1000" height="60">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: glow 6s ease-in-out infinite }
+    }
+    @keyframes glow {
+      0%, 55% { opacity: 0; transform: translateX(0) }
+      65% { opacity: 1 }
+      100% { opacity: 0; transform: translateX(-460px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="steel">
+      <stop stop-color="#88868a" stop-opacity="0"/>
+      <stop offset=".69" stop-color="#827d83"/>
+      <stop offset=".87" stop-color="#d9d4d1"/>
+      <stop offset="1" stop-color="#757176"/>
+    </linearGradient>
+    <g id="wing">
+      <path fill="url(#steel)" d="M0 30 462 28Q432 27 410 8Q447 30 477 25L460 30 477 35Q447 30 410 52Q432 33 462 32ZM396 31Q379 31 357 15Q387 31 431 27L407 31Q383 31 356 45Q390 32 431 33Z"/>
+      <path class="pulse" opacity="0" fill="#eb0926" d="M490 30Q468 28 464 20Q465 29 417 30Q465 31 464 40Q468 32 490 30Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#wing"/>
+  <use xlink:href="#wing" transform="translate(1000) scale(-1 1)"/>
+  <path fill="#eb0926" d="M500 1Q502 27 519 30Q502 33 500 59Q498 33 481 30Q498 27 500 1Z"/>
+</svg>

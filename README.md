@@ -15,6 +15,21 @@
   <a href="mailto:caeulalio2608@gmail.com"><img src="./assets/email.svg" alt="Enviar e-mail" height="40"></a>
 </p>
 
+<details>
+<summary><b>❯_ Terminal interativo</b></summary>
+
+Abra o arquivo `index.html` no navegador depois de baixar o repositório ou rode o terminal local com Bash.
+
+```bash
+git clone https://github.com/caz1ogit/caz1ogit.git
+cd caz1ogit
+./caz1ogit.sh
+```
+
+Digite `help` ou experimente `whoami`, `projetos` e `cat stack.txt`. Use **Tab** para completar comandos e **↑ / ↓** para navegar pelo histórico. Os dois terminais consultam apenas os dados do perfil.
+
+</details>
+
 <p align="center">
   <img src="./assets/stack.svg" width="100%" alt="Kubernetes, Docker, Node.js, Python, Linux, Grafana, Prometheus, Terraform, PostgreSQL e Loki">
 </p>

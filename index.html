@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="O terminal de Cassio Bona Eulalio. Explore projetos, experiência e ferramentas de DevOps, backend e segurança.">
+  <title>Cassio Bona — Terminal</title>
+  <link rel="icon" href="assets/star.svg">
+  <link rel="stylesheet" href="terminal.css">
+  <script defer src="perfil.js"></script>
+  <script defer src="terminal.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C13 10 14 11 24 12 14 13 13 14 12 24 11 14 10 13 0 12 10 11 11 10 12 0"/></symbol>
+    <symbol id="prompt" viewBox="0 0 24 24"><path d="m3 5 7 7-7 7m9 0h9"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+    <symbol id="collapse" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/></symbol>
+    <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18m-12 0V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+    <symbol id="enter" viewBox="0 0 24 24"><path d="M20 5v10H4m5-5-5 5 5 5"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+  </svg>
+
+  <header>
+    <div class="brand"><img src="assets/star.svg" alt="" width="38" height="38">caz1ogit</div>
+    <nav aria-label="Redes sociais">
+      <a href="https://github.com/caz1ogit" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="https://linkedin.com/in/cassio-bona-653669229/" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h1><img src="assets/name.webp" alt="Cassio Bona" width="1500" height="422"></h1>
+      <p class="roles">DevOps <svg aria-hidden="true"><use href="#spark"/></svg> Backend <svg aria-hidden="true"><use href="#spark"/></svg> Segurança</p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <img id="emblem" src="assets/emblem-static.webp" width="700" height="600" alt="">
+    </div>
+    <section class="terminal" aria-label="Terminal interativo do perfil">
+      <div class="titlebar">
+        <svg aria-hidden="true"><use href="#prompt"/></svg>
+        bash <span>~/caz1ogit</span>
+        <button id="clear" title="Limpar terminal (Ctrl + L)" aria-label="Limpar terminal"><svg aria-hidden="true"><use href="#trash"/></svg></button>
+        <button id="resize" title="Expandir terminal" aria-label="Expandir terminal" aria-expanded="false"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+      </div>
+      <div class="screen">
+        <div id="log" role="log" aria-label="Saída do terminal" aria-live="polite">
+          <div>Digite <button data-command="help">help</button> para ver os comandos disponíveis.</div>
+        </div>
+        <form id="command-line" autocomplete="off">
+          <label for="input" class="prompt"><b><span>visitante@</span>caz1ogit</b>:~$</label>
+          <div class="field">
+            <input id="input" type="text" maxlength="256" autocorrect="off" autocapitalize="none" spellcheck="false" aria-label="Comando" placeholder=" " enterkeyhint="send">
+            <span class="cursor"></span>
+          </div>
+          <button type="submit" aria-label="Executar comando" title="Executar comando"><svg aria-hidden="true"><use href="#enter"/></svg></button>
+        </form>
+        <button id="restart" hidden>Iniciar nova sessão ↵</button>
+      </div>
+      <div class="shortcuts" role="group" aria-label="Comandos rápidos">
+        <button data-command="whoami">whoami</button>
+        <button data-command="stack">stack</button>
+        <button data-command="projetos">projetos</button>
+        <button data-command="ctf">ctf</button>
+        <button data-command="contato">contato</button>
+      </div>
+    </section>
+    <noscript>Ative JavaScript para usar o terminal ou execute ./caz1ogit.sh no repositório.</noscript>
+  </main>
+
+  <footer>
+    <div class="place"><svg aria-hidden="true"><use href="#pin"/></svg> Porto Velho, RO <time id="clock" aria-label="Hora local"></time></div>
+    <div class="barcode" aria-hidden="true"></div>
+    <button id="motion"><svg aria-hidden="true"><use href="#pause"/></svg><span>Pausar animação</span></button>
+  </footer>
+</body>
+</html>
