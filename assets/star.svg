@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="-54 -54 108 108">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      path { animation: turn 14s ease-in-out infinite }
+    }
+    @keyframes turn {
+      0%, 34% { transform: rotate(0deg) }
+      44%, 87% { transform: rotate(180deg) }
+      97%, 100% { transform: rotate(360deg) }
+    }
+  </style>
+  <path fill="#eb0926" d="M-5 0 -9 -37 -3 -31 3 -47 5 -8 34 -28 32 -23 45 -26 11 2 44 10 35 12 39 15 8 12 4 47 -3 32 -6 44 -6 13 -38 30 -33 24 -44 26 -15 7 -49 -5 -29 -6 -31 -10Z"/>
+</svg>

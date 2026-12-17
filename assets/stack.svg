@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-labelledby="title">
+  <title id="title">Kubernetes, Docker, Node.js, Python, Linux, Grafana, Prometheus, Terraform, PostgreSQL e Loki</title>
+  <style>
+    text {
+      font: 900 37px 'Arial Black', 'Helvetica Neue', Arial, sans-serif;
+      letter-spacing: -1px;
+      fill: #eae8e6;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .track { animation: slide 38s linear infinite }
+    }
+    @keyframes slide { to { transform: translateX(-2480px) } }
+  </style>
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#080708"/>
+      <stop offset=".045" stop-color="#080708" stop-opacity="0"/>
+      <stop offset=".955" stop-color="#080708" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080708"/>
+    </linearGradient>
+    <path id="star" fill="#eb0926" transform="translate(0 42) scale(.35)" d="M-5 0 -9 -37 -3 -31 3 -47 5 -8 34 -28 32 -23 45 -26 11 2 44 10 35 12 39 15 8 12 4 47 -3 32 -6 44 -6 13 -38 30 -33 24 -44 26 -15 7 -49 -5 -29 -6 -31 -10Z"/>
+    <g id="tools">
+      <use xlink:href="#star"/>
+      <text x="48" y="55" textLength="212" lengthAdjust="spacingAndGlyphs">KUBERNETES</text>
+      <use xlink:href="#star" x="308"/>
+      <text x="356" y="55" textLength="138" lengthAdjust="spacingAndGlyphs">DOCKER</text>
+      <use xlink:href="#star" x="542"/>
+      <text x="590" y="55" textLength="136" lengthAdjust="spacingAndGlyphs">NODE.JS</text>
+      <use xlink:href="#star" x="774"/>
+      <text x="822" y="55" textLength="136" lengthAdjust="spacingAndGlyphs">PYTHON</text>
+      <use xlink:href="#star" x="1006"/>
+      <text x="1054" y="55" textLength="98" lengthAdjust="spacingAndGlyphs">LINUX</text>
+      <use xlink:href="#star" x="1200"/>
+      <text x="1248" y="55" textLength="151" lengthAdjust="spacingAndGlyphs">GRAFANA</text>
+      <use xlink:href="#star" x="1447"/>
+      <text x="1495" y="55" textLength="208" lengthAdjust="spacingAndGlyphs">PROMETHEUS</text>
+      <use xlink:href="#star" x="1751"/>
+      <text x="1799" y="55" textLength="191" lengthAdjust="spacingAndGlyphs">TERRAFORM</text>
+      <use xlink:href="#star" x="2038"/>
+      <text x="2086" y="55" textLength="184" lengthAdjust="spacingAndGlyphs">POSTGRESQL</text>
+      <use xlink:href="#star" x="2318"/>
+      <text x="2366" y="55" textLength="66" lengthAdjust="spacingAndGlyphs">LOKI</text>
+    </g>
+  </defs>
+  <rect width="1200" height="84" fill="#080708"/>
+  <g class="track">
+    <use xlink:href="#tools"/>
+    <use xlink:href="#tools" x="2480"/>
+  </g>
+  <rect width="1200" height="84" fill="url(#fade)"/>
+</svg>
